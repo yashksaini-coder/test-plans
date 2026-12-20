@@ -504,5 +504,24 @@
       "mplex",
       "yamux"
     ]
+  },
+  {
+    "id": "js-v3.6",
+    "containerImageID": "ghcr.io/libp2p/test-plans/transport-interop/js-v3.x",
+    "transports": [
+      "tcp",
+      "ws",
+      {
+        "name": "wss",
+        "onlyDial": true
+      }
+    ],
+    "secureChannels": [
+      "noise"
+    ],
+    "muxers": [
+      "mplex",
+      "yamux"
+    ]
   }
 ]
